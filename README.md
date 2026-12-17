@@ -2,7 +2,7 @@
 
 # Hi, I'm Bernadette! 👋
 
-<img src="cat.gif" alt="Profile visual" width="190" align="right" />
+<img src="cat.gif" alt="Profile visual" width="300" align="right" />
 
 ✨ Computer Science Graduate (AI, ML & Software Engineering)
 

@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/Bernadette077/Bernadette077/main/cat.gif" alt="Cute cat GIF" width="140" align="right" />
-
 # Hi, I'm Bernadette! 👋
+
+<img src="https://github.com/Bernadette077/Bernadette077/blob/main/cat.gif?raw=true" alt="Cute cat GIF" width="350" align="right" />
 
 ✨ Computer Science Graduate (AI, ML & Software Engineering)
 

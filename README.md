@@ -1,15 +1,8 @@
-
-
-
 # Hi, I'm Bernadette! 👋
 
 ✨ Computer Science Graduate (AI, ML & Software Engineering)
 
 🌱 Exploring RAG, cloud & full-stack web development
-
-*Let's connect!*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
 
 <br />
 

@@ -1,7 +1,5 @@
 # Hi, I'm Bernadette! 👋
 
-<img src="https://github.com/Bernadette077/Bernadette077/blob/main/cat.gif?raw=true" alt="Cute cat GIF" width="350" align="right" />
-
 ✨ Computer Science Graduate (AI, ML & Software Engineering)
 
 🌱 Exploring RAG, cloud & full-stack web development

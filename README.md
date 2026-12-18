@@ -2,7 +2,7 @@
 
 # Hi, I'm Bernadette! 👋
 
-✨ Computer Science Graduate @ Universiti Sains Malaysia (AI, ML & Software Engineering)
+✨ Computer Science Student @ Universiti Sains Malaysia (AI, ML & Software Engineering)
 
 🌱 Exploring RAG, cloud & full-stack web development
 
